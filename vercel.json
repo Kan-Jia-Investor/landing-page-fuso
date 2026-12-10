@@ -325,6 +325,296 @@
     },
     {
       "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe74-warisan-ayah.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/32-canter-fe74/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe74hd-jalan-desa.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/33-canter-fe74hd/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe84g-ukiran-jepara.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/34-canter-fe84g/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ecanter-langit-biru.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/35-ecanter/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-feshdx-tepi-sungai.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/36-canter-feshdx/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fm65fl-partner-setia.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/37-fighterx-fm65fl/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fn61fs-kebun-ke-pabrik.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/38-fighterx-fn61fs/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fn62fhdr-jalan-mulus.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/39-fighterx-fn62fhdr/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fm65f-th-rezeki.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/40-fighterx-fm65f-th/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe71-rute-urban.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/41-canter-fe71/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe74-rasio-tenaga.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/42-canter-fe74/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe74hd-kinerja-medan.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/43-canter-fe74hd/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe84g-volume-kargo.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/44-canter-fe84g/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ecanter-elektrifikasi-armada.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/45-ecanter/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe74hds-kecepatan-traksi.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/46-canter-fe74hds/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fm65fl-dalam-angka.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/47-fighterx-fm65fl/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fn61fs-konfigurasi-6x2.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/48-fighterx-fn61fs/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fn62fhdr-aplikasi-tambang.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/49-fighterx-fn62fhdr/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fm65f-th-spesifikasi.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/50-fighterx-fm65f-th/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe71-mimpi-gede.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/51-canter-fe71/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe74-ngebut-safety.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/52-canter-fe74/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe74hd-skip-drama.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/53-canter-fe74hd/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe84g-stok-banyak.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/54-canter-fe84g/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ecanter-seriusan-ada.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/55-ecanter/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-feshdx-auto-lewat.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/56-canter-feshdx/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fm65fl-siap-nemenin.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/57-fighterx-fm65fl/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fn61fs-26-ton.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/58-fighterx-fn61fs/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fn62fhdr-auto-gas.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/59-fighterx-fn62fhdr/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fm65f-th-bertenaga.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/60-fighterx-fm65f-th/index.html"
+    },
+    {
+      "source": "/",
       "destination": "/home.html"
     }
   ]
