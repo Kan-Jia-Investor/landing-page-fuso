@@ -1,4 +1,17 @@
 {
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "https://info-mitsubishifuso.com/$1",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/",
@@ -72,20 +85,247 @@
     },
     {
       "source": "/",
-      "destination": "/home.html"
-    }
-  ],
-  "redirects": [
-    {
-      "source": "/(.*)",
       "has": [
         {
           "type": "host",
-          "value": "www.info-mitsubishifuso.com"
+          "value": "fighter-fn62fhdr.info-mitsubishifuso.com"
         }
       ],
-      "destination": "https://info-mitsubishifuso.com/$1",
-      "permanent": true
+      "destination": "/08-fighterx-fn62fhdr/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fm65f-th.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/09-fighterx-fm65f-th/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe74.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/10-canter-fe74/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe71-santai.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/11-canter-fe71/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe74-santai.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/12-canter-fe74/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe74hd-santai.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/13-canter-fe74hd/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe84g-santai.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/14-canter-fe84g/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ecanter-santai.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/15-ecanter/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-feshdx.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/16-canter-feshdx/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fm65fl-santai.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/17-fighterx-fm65fl/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fn61fs-santai.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/18-fighterx-fn61fs/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fn62fhdr-santai.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/19-fighterx-fn62fhdr/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fm65f-th-santai.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/20-fighterx-fm65f-th/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe71-promo.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/21-canter-fe71/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe74-promo.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/22-canter-fe74/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe74hd-promo.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/23-canter-fe74hd/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe84g-promo.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/24-canter-fe84g/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ecanter-promo.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/25-ecanter/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe74hds-promo.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/26-canter-fe74hds/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fm65fl-promo.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/27-fighterx-fm65fl/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fn61fs-promo.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/28-fighterx-fn61fs/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fn62fhdr-promo.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/29-fighterx-fn62fhdr/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fm65f-th-promo.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/30-fighterx-fm65f-th/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe71-pasar.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/31-canter-fe71/index.html"
+    },
+    {
+      "source": "/",
+      "destination": "/home.html"
     }
   ]
 }
