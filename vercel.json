@@ -1,13 +1,92 @@
 {
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/", "has": [{ "type": "host", "value": "canter-fe71.info-mitsubishifuso.com" }],   "destination": "/01-canter-fe71/index.html" },
-    { "source": "/", "has": [{ "type": "host", "value": "canter-fe74hd.info-mitsubishifuso.com" }], "destination": "/02-canter-fe74hd/index.html" },
-    { "source": "/", "has": [{ "type": "host", "value": "canter-fe84g.info-mitsubishifuso.com" }],  "destination": "/03-canter-fe84g/index.html" },
-    { "source": "/", "has": [{ "type": "host", "value": "ecanter.info-mitsubishifuso.com" }],       "destination": "/04-ecanter/index.html" },
-    { "source": "/", "has": [{ "type": "host", "value": "canter-fe74hds.info-mitsubishifuso.com" }],"destination": "/05-canter-fe74hds/index.html" },
-    { "source": "/", "has": [{ "type": "host", "value": "fighter-fm65fl.info-mitsubishifuso.com" }],"destination": "/06-fighterx-fm65fl/index.html" },
-    { "source": "/", "has": [{ "type": "host", "value": "fighter-fn61fs.info-mitsubishifuso.com" }],"destination": "/07-fighterx-fn61fs/index.html" },
-    { "source": "/", "destination": "/home.html" }
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe71.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/01-canter-fe71/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe74hd.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/02-canter-fe74hd/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe84g.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/03-canter-fe84g/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ecanter.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/04-ecanter/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "canter-fe74hds.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/05-canter-fe74hds/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fm65fl.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/06-fighterx-fm65fl/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fighter-fn61fs.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "/07-fighterx-fn61fs/index.html"
+    },
+    {
+      "source": "/",
+      "destination": "/home.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.info-mitsubishifuso.com"
+        }
+      ],
+      "destination": "https://info-mitsubishifuso.com/$1",
+      "permanent": true
+    }
   ]
 }
