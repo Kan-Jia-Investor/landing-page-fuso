@@ -102,6 +102,19 @@
   }
   .go::after{content:'→';transition:transform .22s ease}
   .card:hover .go::after{transform:translateX(5px)}
+  .main{display:flex;flex-direction:column;flex:1;text-decoration:none;color:inherit}
+  .vars{
+    display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+    padding:13px 20px;border-top:1px solid var(--line);background:#161a1f
+  }
+  .vars b{font-size:.75rem;font-weight:600;color:var(--muted);margin-right:2px}
+  .vars a{
+    font-size:.78rem;font-weight:600;text-decoration:none;color:#c5ccd5;
+    background:#242931;border:1px solid var(--line);
+    padding:5px 11px;border-radius:7px;transition:.18s
+  }
+  .vars a:hover{background:var(--red);border-color:var(--red);color:#fff}
+  .vars a:focus-visible{outline:2px solid var(--red2);outline-offset:2px}
 
   /* ---- footer ---- */
   footer{border-top:1px solid var(--line);padding:34px 0;margin-top:40px}
@@ -128,7 +141,7 @@
 <section class="hero">
   <div class="wrap">
     <h1>Pilih truk yang <em>sesuai</em> muatan bisnis Anda.</h1>
-    <p>Sebelas model, dari light duty 5 ton sampai tractor head 6x4 dengan GCW 36 ton. Buka salah satu untuk melihat spesifikasi, pilihan karoseri, dan sektor usaha yang cocok.</p>
+    <p>Sebelas model, dari light duty 5 ton sampai tractor head 6x4 dengan GCW 36 ton — tersedia dalam 31 halaman dengan sudut penyampaian berbeda. Buka salah satu untuk melihat spesifikasi, pilihan karoseri, dan sektor usaha yang cocok.</p>
   </div>
 </section>
 
@@ -140,96 +153,116 @@
     </div>
     <div class="grid">
 
-      <a class="card" href="https://canter-fe71.info-mitsubishifuso.com">
-        <div class="shot">
-          <img loading="lazy" decoding="async" alt="Canter FE 71" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/CANTER-FE-71.webp">
-          <div class="badge">FE 71</div>
-        </div>
-        <div class="body">
-          <h3>Canter FE 71</h3>
-          <p>Lincah untuk distribusi harian dan jalur perkotaan yang padat.</p>
-          <div class="specs"><span>GVW 5.150 kg</span><span>108 PS</span><span>3.907 cc</span></div>
-          <div class="go">Lihat detail</div>
-        </div>
-      </a>
+      <article class="card">
+        <a class="main" href="https://canter-fe71.info-mitsubishifuso.com">
+          <div class="shot">
+            <img loading="lazy" decoding="async" alt="Canter FE 71" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/CANTER-FE-71.webp">
+            <div class="badge">FE 71</div>
+          </div>
+          <div class="body">
+            <h3>Canter FE 71</h3>
+            <p>Lincah untuk distribusi harian dan jalur perkotaan yang padat.</p>
+            <div class="specs"><span>GVW 5.150 kg</span><span>108 PS</span><span>3.907 cc</span></div>
+            <div class="go">Lihat detail</div>
+          </div>
+        </a>
+        <div class="vars"><b>Versi naskah</b><a href="https://canter-fe71.info-mitsubishifuso.com" title="Efisiensi Operasional dengan Canter FE 71">Informatif</a><a href="https://canter-fe71-santai.info-mitsubishifuso.com" title="Truk pertama yang pas buat usaha frozen food kamu">Santai</a><a href="https://canter-fe71-promo.info-mitsubishifuso.com" title="Berhenti sewa truk. Saatnya punya sendiri.">Promo</a><a href="https://canter-fe71-pasar.info-mitsubishifuso.com" title="Dari pasar subuh ke puluhan pelanggan restoran">Pasar subuh</a></div>
+      </article>
 
-      <a class="card" href="https://canter-fe74.info-mitsubishifuso.com">
-        <div class="shot">
-          <img loading="lazy" decoding="async" alt="Canter FE 74" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/FE_74.webp">
-          <div class="badge">FE 74</div>
-        </div>
-        <div class="body">
-          <h3>Canter FE 74</h3>
-          <p>Kecepatan jelajah tinggi untuk pengiriman yang menuntut ketepatan waktu.</p>
-          <div class="specs"><span>GVW 8.250 kg</span><span>136 PS</span><span>Maks. 118 km/jam</span></div>
-          <div class="go">Lihat detail</div>
-        </div>
-      </a>
+      <article class="card">
+        <a class="main" href="https://canter-fe74.info-mitsubishifuso.com">
+          <div class="shot">
+            <img loading="lazy" decoding="async" alt="Canter FE 74" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/FE_74.webp">
+            <div class="badge">FE 74</div>
+          </div>
+          <div class="body">
+            <h3>Canter FE 74</h3>
+            <p>Kecepatan jelajah tinggi untuk pengiriman yang menuntut ketepatan waktu.</p>
+            <div class="specs"><span>GVW 8.250 kg</span><span>136 PS</span><span>Maks. 118 km/jam</span></div>
+            <div class="go">Lihat detail</div>
+          </div>
+        </a>
+        <div class="vars"><b>Versi naskah</b><a href="https://canter-fe74.info-mitsubishifuso.com" title="Ketepatan waktu sebagai standar layanan">Informatif</a><a href="https://canter-fe74-santai.info-mitsubishifuso.com" title="Kiriman sampai lebih cepat, pelanggan makin senang">Santai</a><a href="https://canter-fe74-promo.info-mitsubishifuso.com" title="Order melonjak? Armada Anda harus siap hari ini.">Promo</a></div>
+      </article>
 
-      <a class="card" href="https://canter-fe74hd.info-mitsubishifuso.com">
-        <div class="shot">
-          <img loading="lazy" decoding="async" alt="Canter FE 74 HD" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/herobanner-FE-74HD_2.webp">
-          <div class="badge">FE 74 HD</div>
-        </div>
-        <div class="body">
-          <h3>Canter FE 74 HD</h3>
-          <p>Serbaguna untuk berbagai industri — dari keramik sampai galian pasir.</p>
-          <div class="specs"><span>GVW 8.250 kg</span><span>136 PS</span><span>Torsi 43 kgm</span></div>
-          <div class="go">Lihat detail</div>
-        </div>
-      </a>
+      <article class="card">
+        <a class="main" href="https://canter-fe74hd.info-mitsubishifuso.com">
+          <div class="shot">
+            <img loading="lazy" decoding="async" alt="Canter FE 74 HD" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/herobanner-FE-74HD_2.webp">
+            <div class="badge">FE 74 HD</div>
+          </div>
+          <div class="body">
+            <h3>Canter FE 74 HD</h3>
+            <p>Serbaguna untuk berbagai industri — dari keramik sampai galian pasir.</p>
+            <div class="specs"><span>GVW 8.250 kg</span><span>136 PS</span><span>Torsi 43 kgm</span></div>
+            <div class="go">Lihat detail</div>
+          </div>
+        </a>
+        <div class="vars"><b>Versi naskah</b><a href="https://canter-fe74hd.info-mitsubishifuso.com" title="Canter FE 74 HD">Informatif</a><a href="https://canter-fe74hd-santai.info-mitsubishifuso.com" title="Angkut pasir dan semen? Serahkan ke si kuat ini">Santai</a><a href="https://canter-fe74hd-promo.info-mitsubishifuso.com" title="Satu truk, dua kali lipat produktivitas.">Promo</a></div>
+      </article>
 
-      <a class="card" href="https://canter-fe84g.info-mitsubishifuso.com">
-        <div class="shot">
-          <img loading="lazy" decoding="async" alt="Canter FE 84G" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/FE_84_G.webp">
-          <div class="badge">FE 84G</div>
-        </div>
-        <div class="body">
-          <h3>Canter FE 84G</h3>
-          <p>Sasis terpanjang di lini Canter, ruang kargo dan muatan lebih besar.</p>
-          <div class="specs"><span>GVW 8.500 kg</span><span>136 PS</span><span>Sasis 7.145 mm</span></div>
-          <div class="go">Lihat detail</div>
-        </div>
-      </a>
+      <article class="card">
+        <a class="main" href="https://canter-fe84g.info-mitsubishifuso.com">
+          <div class="shot">
+            <img loading="lazy" decoding="async" alt="Canter FE 84G" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/FE_84_G.webp">
+            <div class="badge">FE 84G</div>
+          </div>
+          <div class="body">
+            <h3>Canter FE 84G</h3>
+            <p>Sasis terpanjang di lini Canter, ruang kargo dan muatan lebih besar.</p>
+            <div class="specs"><span>GVW 8.500 kg</span><span>136 PS</span><span>Sasis 7.145 mm</span></div>
+            <div class="go">Lihat detail</div>
+          </div>
+        </a>
+        <div class="vars"><b>Versi naskah</b><a href="https://canter-fe84g.info-mitsubishifuso.com" title="Canter FE 84G">Informatif</a><a href="https://canter-fe84g-santai.info-mitsubishifuso.com" title="Lemari, kasur, sofa, semua muat sekali jalan">Santai</a><a href="https://canter-fe84g-promo.info-mitsubishifuso.com" title="Muat lebih banyak. Untung lebih banyak.">Promo</a></div>
+      </article>
 
-      <a class="card" href="https://canter-fe74hds.info-mitsubishifuso.com">
-        <div class="shot">
-          <img loading="lazy" decoding="async" alt="Canter FE 74 HDS" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/FE_74_HDSweb.webp">
-          <div class="badge">FE 74 HDS</div>
-        </div>
-        <div class="body">
-          <h3>Canter FE 74 HDS</h3>
-          <p>Satu truk untuk banyak rute, kuat di tanjakan maupun jalur panjang.</p>
-          <div class="specs"><span>GVW 8.250 kg</span><span>136 PS</span><span>Maks. 103 km/jam</span></div>
-          <div class="go">Lihat detail</div>
-        </div>
-      </a>
+      <article class="card">
+        <a class="main" href="https://canter-fe74hds.info-mitsubishifuso.com">
+          <div class="shot">
+            <img loading="lazy" decoding="async" alt="Canter FE 74 HDS" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/FE_74_HDSweb.webp">
+            <div class="badge">FE 74 HDS</div>
+          </div>
+          <div class="body">
+            <h3>Canter FE 74 HDS</h3>
+            <p>Satu truk untuk banyak rute, kuat di tanjakan maupun jalur panjang.</p>
+            <div class="specs"><span>GVW 8.250 kg</span><span>136 PS</span><span>Maks. 103 km/jam</span></div>
+            <div class="go">Lihat detail</div>
+          </div>
+        </a>
+        <div class="vars"><b>Versi naskah</b><a href="https://canter-fe74hds.info-mitsubishifuso.com" title="Canter FE 74 HDS">Informatif</a><a href="https://canter-fe74hds-promo.info-mitsubishifuso.com" title="Lebih cepat sampai, lebih banyak order.">Promo</a></div>
+      </article>
 
-      <a class="card" href="https://canter-feshdx.info-mitsubishifuso.com">
-        <div class="shot">
-          <img loading="lazy" decoding="async" alt="Canter FE SHDX" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/herobanner-FE-SHDX.webp">
-          <div class="badge">FE SHDX</div>
-        </div>
-        <div class="body">
-          <h3>Canter FE SHDX</h3>
-          <p>Daya tanjak kuat dengan bak lega — mantap walau penuh material.</p>
-          <div class="specs"><span>GVW 8.500 kg</span><span>136 PS</span><span>Torsi 43 kgm</span></div>
-          <div class="go">Lihat detail</div>
-        </div>
-      </a>
+      <article class="card">
+        <a class="main" href="https://canter-feshdx.info-mitsubishifuso.com">
+          <div class="shot">
+            <img loading="lazy" decoding="async" alt="Canter FE SHDX" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/herobanner-FE-SHDX.webp">
+            <div class="badge">FE SHDX</div>
+          </div>
+          <div class="body">
+            <h3>Canter FE SHDX</h3>
+            <p>Daya tanjak kuat dengan bak lega — mantap walau penuh material.</p>
+            <div class="specs"><span>GVW 8.500 kg</span><span>136 PS</span><span>Torsi 43 kgm</span></div>
+            <div class="go">Lihat detail</div>
+          </div>
+        </a>
+      </article>
 
-      <a class="card" href="https://ecanter.info-mitsubishifuso.com">
-        <div class="shot">
-          <img loading="lazy" decoding="async" alt="eCanter" src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/public/assets/img/home-revamp/preloader-ecanter-1.webp">
-          <div class="badge ev">Listrik</div>
-        </div>
-        <div class="body">
-          <h3>eCanter</h3>
-          <p>Truk listrik tanpa emisi, operasional senyap untuk zona dalam kota.</p>
-          <div class="specs"><span>GVW 6.000 kg</span><span>150 PS</span><span>±140 km</span><span>Garansi 6 th</span></div>
-          <div class="go">Lihat detail</div>
-        </div>
-      </a>
+      <article class="card">
+        <a class="main" href="https://ecanter.info-mitsubishifuso.com">
+          <div class="shot">
+            <img loading="lazy" decoding="async" alt="eCanter" src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/public/assets/img/home-revamp/preloader-ecanter-1.webp">
+            <div class="badge ev">Listrik</div>
+          </div>
+          <div class="body">
+            <h3>eCanter</h3>
+            <p>Truk listrik tanpa emisi, operasional senyap untuk zona dalam kota.</p>
+            <div class="specs"><span>GVW 6.000 kg</span><span>150 PS</span><span>±140 km</span><span>Garansi 6 th</span></div>
+            <div class="go">Lihat detail</div>
+          </div>
+        </a>
+        <div class="vars"><b>Versi naskah</b><a href="https://ecanter.info-mitsubishifuso.com" title="FUSO eCanter">Informatif</a><a href="https://ecanter-santai.info-mitsubishifuso.com" title="Kirim barang tanpa asap, tanpa berisik">Santai</a><a href="https://ecanter-promo.info-mitsubishifuso.com" title="Masa depan logistik sudah tiba. Anda ikut atau tertinggal?">Promo</a></div>
+      </article>
 
     </div>
   </div>
@@ -243,57 +276,69 @@
     </div>
     <div class="grid">
 
-      <a class="card" href="https://fighter-fm65fl.info-mitsubishifuso.com">
-        <div class="shot">
-          <img loading="lazy" decoding="async" alt="Fighter X FM65FL Hi-Gear" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/fm65fsl-desktoop.webp">
-          <div class="badge">FM65FL · 4x2</div>
-        </div>
-        <div class="body">
-          <h3>Fighter X FM65FL Hi-Gear</h3>
-          <p>Mesin turbo 6M60 untuk distribusi antarkota jarak jauh.</p>
-          <div class="specs"><span>GVW 16.000 kg</span><span>240 PS</span><span>Torsi 80 kgm</span><span>Tangki 200 L</span></div>
-          <div class="go">Lihat detail</div>
-        </div>
-      </a>
+      <article class="card">
+        <a class="main" href="https://fighter-fm65fl.info-mitsubishifuso.com">
+          <div class="shot">
+            <img loading="lazy" decoding="async" alt="Fighter X FM65FL Hi-Gear" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/fm65fsl-desktoop.webp">
+            <div class="badge">FM65FL · 4x2</div>
+          </div>
+          <div class="body">
+            <h3>Fighter X FM65FL Hi-Gear</h3>
+            <p>Mesin turbo 6M60 untuk distribusi antarkota jarak jauh.</p>
+            <div class="specs"><span>GVW 16.000 kg</span><span>240 PS</span><span>Torsi 80 kgm</span><span>Tangki 200 L</span></div>
+            <div class="go">Lihat detail</div>
+          </div>
+        </a>
+        <div class="vars"><b>Versi naskah</b><a href="https://fighter-fm65fl.info-mitsubishifuso.com" title="Fighter X FM65FL Hi-Gear">Informatif</a><a href="https://fighter-fm65fl-santai.info-mitsubishifuso.com" title="Kirim sembako antarkota jadi lebih tenang">Santai</a><a href="https://fighter-fm65fl-promo.info-mitsubishifuso.com" title="Kuasai rute antarkota Anda.">Promo</a></div>
+      </article>
 
-      <a class="card" href="https://fighter-fn61fs.info-mitsubishifuso.com">
-        <div class="shot">
-          <img loading="lazy" decoding="async" alt="Fighter X FN61FS" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/6-6x2-FN-61-FS-BOX-1.png">
-          <div class="badge">FN61FS · 6x2</div>
-        </div>
-        <div class="body">
-          <h3>Fighter X FN61FS</h3>
-          <p>Sasis tiga sumbu, beban tersebar merata — andal untuk armada tangki.</p>
-          <div class="specs"><span>GVW 26.000 kg</span><span>240 PS</span><span>6x2 · 3 sumbu</span></div>
-          <div class="go">Lihat detail</div>
-        </div>
-      </a>
+      <article class="card">
+        <a class="main" href="https://fighter-fn61fs.info-mitsubishifuso.com">
+          <div class="shot">
+            <img loading="lazy" decoding="async" alt="Fighter X FN61FS" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/6-6x2-FN-61-FS-BOX-1.png">
+            <div class="badge">FN61FS · 6x2</div>
+          </div>
+          <div class="body">
+            <h3>Fighter X FN61FS</h3>
+            <p>Sasis tiga sumbu, beban tersebar merata — andal untuk armada tangki.</p>
+            <div class="specs"><span>GVW 26.000 kg</span><span>240 PS</span><span>6x2 · 3 sumbu</span></div>
+            <div class="go">Lihat detail</div>
+          </div>
+        </a>
+        <div class="vars"><b>Versi naskah</b><a href="https://fighter-fn61fs.info-mitsubishifuso.com" title="Fondasi andal untuk armada tangki">Informatif</a><a href="https://fighter-fn61fs-santai.info-mitsubishifuso.com" title="Panen melimpah? Angkutnya sekalian banyak">Santai</a><a href="https://fighter-fn61fs-promo.info-mitsubishifuso.com" title="Kapasitas besar, kepercayaan pelanggan lebih besar.">Promo</a></div>
+      </article>
 
-      <a class="card" href="https://fighter-fn62fhdr.info-mitsubishifuso.com">
-        <div class="shot">
-          <img loading="lazy" decoding="async" alt="Fighter X FN62F HD R" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/2-6X4-FN-62-HD-24.png">
-          <div class="badge">FN62F HD R · 6x4</div>
-        </div>
-        <div class="body">
-          <h3>Fighter X FN62F HD R</h3>
-          <p>Penggerak 6x4 untuk medan ekstrem — pertambangan dan jalan proyek.</p>
-          <div class="specs"><span>GVW 26.000 kg</span><span>270 PS</span><span>Daya tanjak 58%</span><span>9 percepatan</span></div>
-          <div class="go">Lihat detail</div>
-        </div>
-      </a>
+      <article class="card">
+        <a class="main" href="https://fighter-fn62fhdr.info-mitsubishifuso.com">
+          <div class="shot">
+            <img loading="lazy" decoding="async" alt="Fighter X FN62F HD R" src="https://www.ktbfuso.co.id/wp-content/uploads/2023/02/2-6X4-FN-62-HD-24.png">
+            <div class="badge">FN62F HD R · 6x4</div>
+          </div>
+          <div class="body">
+            <h3>Fighter X FN62F HD R</h3>
+            <p>Penggerak 6x4 untuk medan ekstrem — pertambangan dan jalan proyek.</p>
+            <div class="specs"><span>GVW 26.000 kg</span><span>270 PS</span><span>Daya tanjak 58%</span><span>9 percepatan</span></div>
+            <div class="go">Lihat detail</div>
+          </div>
+        </a>
+        <div class="vars"><b>Versi naskah</b><a href="https://fighter-fn62fhdr.info-mitsubishifuso.com" title="Performa tangguh di medan ekstrem">Informatif</a><a href="https://fighter-fn62fhdr-santai.info-mitsubishifuso.com" title="Jalan proyek rusak? Truk ini nggak rewel">Santai</a><a href="https://fighter-fn62fhdr-promo.info-mitsubishifuso.com" title="Medan berat bukan lagi alasan target meleset.">Promo</a></div>
+      </article>
 
-      <a class="card" href="https://fighter-fm65f-th.info-mitsubishifuso.com">
-        <div class="shot">
-          <img loading="lazy" decoding="async" alt="Fighter X FM65F Tractor Head" src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/dist/assets/img/th4x2/th-hero.png">
-          <div class="badge">FM65F · Tractor Head</div>
-        </div>
-        <div class="body">
-          <h3>Fighter X FM65F Tractor Head</h3>
-          <p>Tractor head untuk logistik kontainer, lincah di pelabuhan dan depo.</p>
-          <div class="specs"><span>GCW 36.000 kg</span><span>270 PS</span><span>Torsi 880 Nm</span><span>Radius putar 6,4 m</span></div>
-          <div class="go">Lihat detail</div>
-        </div>
-      </a>
+      <article class="card">
+        <a class="main" href="https://fighter-fm65f-th.info-mitsubishifuso.com">
+          <div class="shot">
+            <img loading="lazy" decoding="async" alt="Fighter X FM65F Tractor Head" src="https://www.ktbfuso.co.id/wp-content/themes/ktb_fuso/dist/assets/img/th4x2/th-hero.png">
+            <div class="badge">FM65F · Tractor Head</div>
+          </div>
+          <div class="body">
+            <h3>Fighter X FM65F Tractor Head</h3>
+            <p>Tractor head untuk logistik kontainer, lincah di pelabuhan dan depo.</p>
+            <div class="specs"><span>GCW 36.000 kg</span><span>270 PS</span><span>Torsi 880 Nm</span><span>Radius putar 6,4 m</span></div>
+            <div class="go">Lihat detail</div>
+          </div>
+        </a>
+        <div class="vars"><b>Versi naskah</b><a href="https://fighter-fm65f-th.info-mitsubishifuso.com" title="Solusi tractor head untuk logistik kontainer">Informatif</a><a href="https://fighter-fm65f-th-santai.info-mitsubishifuso.com" title="Tarik kontainer seharian, sopir tetap nyaman">Santai</a><a href="https://fighter-fm65f-th-promo.info-mitsubishifuso.com" title="Kontainer menumpuk di pelabuhan? Tarik sekarang.">Promo</a></div>
+      </article>
 
     </div>
   </div>
